@@ -1,7 +1,22 @@
-## Hello, World!
+<h2>Hello, World!</h2>
 
- I am a developer who is making some crazy projects
+<p>I am a developer who is making some crazy projects</p>
 
- Currently I am developing:
- * [![Afternoon]([resource/afternoon_wordmark.png])](https://github.com/supportchannel/afternoon)
- * [![itinizify](resource/itinizify_wordmark,png)](https://github.com/itinizify/website)
+<p>Currently I am developing:</p>
+
+<ul>
+  <li>
+    <a href="https://github.com/supportchannel/afternoon">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./resource/afternoon_wordmark_light.png" />
+        <source media="(prefers-color-scheme: light)" srcset="./resource/afternoon_wordmark.png" />
+        <img src="./resource/afternoon_wordmark.png" alt="Afternoon" height="24" />
+      </picture>
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/itinizify/website">
+      <img src="./resource/itinizify_wordmark.png" alt="itinizify" height="24" />
+    </a>
+  </li>
+</ul>
