@@ -4,30 +4,26 @@
 
 <p>Currently I am developing:</p>
 
-<ul>
-  <li>
-    <a href="https://github.com/supportchannel/afternoon">
-      <picture>
-        <source
-          media="(prefers-color-scheme: dark)"
-          srcset="./resource/afternoon_wordmark_light.png"
-        />
-        <source
-          media="(prefers-color-scheme: light)"
-          srcset="./resource/afternoon_wordmark.png"
-        />
-        <img
-          src="./resource/afternoon_wordmark.png"
-          alt="Afternoon"
-          height="48"
-        />
-      </picture>
-    </a>
-  </li>
-
-<li>
-  <a href="https://github.com/itinizify/website">
-    <img src="./resource/itinizify.svg" alt="" height="30" align="middle"/><picture><source media="(prefers-color-scheme: dark)" srcset="./resource/itinizify_wordmark_white.svg"/><source media="(prefers-color-scheme: light)" srcset="./resource/itinizify_wordmark_black.svg"/><img src="./resource/itinizify_wordmark_black.svg" alt="itinizify" height="42" align="middle"/></picture>
+<div>
+  <a href="https://github.com/supportchannel/afternoon">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="./resource/afternoon_wordmark_light.png"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="./resource/afternoon_wordmark.png"
+      />
+      <img
+        src="./resource/afternoon_wordmark.png"
+        alt="Afternoon"
+        height="48"
+      />
+    </picture>
   </a>
-</li>
-</ul>
+</div>
+
+<div>
+  <a href="https://github.com/itinizify/website"><img src="./resource/itinizify.svg" alt="" height="30" align="middle"/><picture><source media="(prefers-color-scheme: dark)" srcset="./resource/itinizify_wordmark_white.svg"/><source media="(prefers-color-scheme: light)" srcset="./resource/itinizify_wordmark_black.svg"/><img src="./resource/itinizify_wordmark_black.svg" alt="itinizify" height="42" align="middle"/></picture></a>
+</div>
