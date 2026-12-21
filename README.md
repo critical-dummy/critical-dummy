@@ -5,7 +5,7 @@
 <p>Currently I am developing:</p>
 
 <div>
-  <a href="https://github.com/supportchannel/afternoon">
+  <a href="https://afternoon.devs.surf/">
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
