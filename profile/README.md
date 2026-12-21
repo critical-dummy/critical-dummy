@@ -16,7 +16,7 @@
         srcset="./resource/afternoon_wordmark.png"
       />
       <img
-        src="./resource/afternoon_wordmark.png"
+        src="https://github.com/critical-dummy/.github/blob/db6a5c19a3cf49f2879760133a10858c38e4df5a/profile/resource/afternoon_wordmark.png"
         alt="Afternoon"
         height="48"
       />
@@ -25,5 +25,5 @@
 </div>
 
 <div>
-  <a href="https://github.com/itinizify/website"><img src="./resource/itinizify.svg" alt="" height="30" align="middle"/><picture><source media="(prefers-color-scheme: dark)" srcset="./resource/itinizify_wordmark_white.svg"/><source media="(prefers-color-scheme: light)" srcset="./resource/itinizify_wordmark_black.svg"/><img src="./resource/itinizify_wordmark_black.svg" alt="itinizify" height="42" align="middle"/></picture></a>
+  <a href="https://github.com/itinizify/website"><img src="./resource/itinizify.svg" alt="" height="30" align="middle"/><picture><source media="(prefers-color-scheme: dark)" srcset="./resource/itinizify_wordmark_white.svg"/><source media="(prefers-color-scheme: light)" srcset="./resource/itinizify_wordmark_black.svg"/><img src="/resource/itinizify_wordmark_black.svg" alt="itinizify" height="42" align="middle"/></picture></a>
 </div>
