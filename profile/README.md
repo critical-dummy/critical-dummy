@@ -25,30 +25,9 @@
     </a>
   </li>
 
-  <li>
+<li>
   <a href="https://github.com/itinizify/website">
-    <img
-      src="./resource/itinizify.svg"
-      alt=""
-      height="48"
-      align="middle"
-    />
-    <picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="./resource/itinizify_wordmark_white.svg"
-      />
-      <source
-        media="(prefers-color-scheme: light)"
-        srcset="./resource/itinizify_wordmark_black.svg"
-      />
-      <img
-        src="./resource/itinizify_wordmark_black.svg"
-        alt="itinizify"
-        height="48"
-        align="middle"
-      />
-    </picture>
+    <img src="./resource/itinizify.svg" alt="" height="30" align="middle"/><picture><source media="(prefers-color-scheme: dark)" srcset="./resource/itinizify_wordmark_white.svg"/><source media="(prefers-color-scheme: light)" srcset="./resource/itinizify_wordmark_black.svg"/><img src="./resource/itinizify_wordmark_black.svg" alt="itinizify" height="42" align="middle"/></picture>
   </a>
 </li>
 </ul>
