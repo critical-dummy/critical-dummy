@@ -25,5 +25,5 @@
 </div>
 
 <div>
-  <a href="https://github.com/itinizify/website"><img src="itinizify.svg" alt="" height="30" align="middle"/><picture><source media="(prefers-color-scheme: dark)" srcset="itinizify_wordmark_white.svg"/><source media="(prefers-color-scheme: light)" srcset="itinizify_wordmark_black.svg"/><img src="itinizify_wordmark_black.svg" alt="itinizify" height="42" align="middle"/></picture></a>
+  <a href="https://itinizify.is-an.ai/"><img src="itinizify.svg" alt="" height="30" align="middle"/><picture><source media="(prefers-color-scheme: dark)" srcset="itinizify_wordmark_white.svg"/><source media="(prefers-color-scheme: light)" srcset="itinizify_wordmark_black.svg"/><img src="itinizify_wordmark_black.svg" alt="itinizify" height="42" align="middle"/></picture></a>
 </div>
