@@ -28,5 +28,5 @@
   <a href="https://itinizify.is-an.ai/"><img src="itinizify.svg" alt="" height="30" align="middle"/><picture><source media="(prefers-color-scheme: dark)" srcset="itinizify_wordmark_white.svg"/><source media="(prefers-color-scheme: light)" srcset="itinizify_wordmark_black.svg"/><img src="itinizify_wordmark_black.svg" alt="itinizify" height="42" align="middle"/></picture></a>
 </div>
 <div>
-  <a href="https://rewide.devs.surf/"><img src="rewide.svg" alt="" height="24" align="middle"/><picture><source media="(prefers-color-scheme: dark)" srcset="rewide_wordmark_white.svg"/><source media="(prefers-color-scheme: light)" srcset="rewide_wordmark_black.svg"/><img src="rewide_wordmark_black.svg" alt="rewide" height="48" align="middle"/></picture></a>
+  <a href="https://rewide.dummy.devs.surf/"><img src="rewide.svg" alt="" height="24" align="middle"/><picture><source media="(prefers-color-scheme: dark)" srcset="rewide_wordmark_white.svg"/><source media="(prefers-color-scheme: light)" srcset="rewide_wordmark_black.svg"/><img src="rewide_wordmark_black.svg" alt="rewide" height="48" align="middle"/></picture></a>
 </div>
